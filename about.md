@@ -1,8 +1,7 @@
 ---
-layout: article
-titles:
-  en: About Me
-key: page-about
+layout: page
+title: About Me
+permalink: /about/
 ---
 
 # About Favourone
